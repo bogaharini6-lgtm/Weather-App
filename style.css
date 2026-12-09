@@ -1,0 +1,269 @@
+
+/* CSS Variables */
+:root {
+    --primary: #2563eb;
+    --secondary: #60a5fa;
+    --background: #eaf3ff;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --radius: 20px;
+    --shadow: 0 8px 25px rgba(37, 99, 235, 0.10);
+}
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.weather-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+.app-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.app-header h1 {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.app-header p {
+    color: var(--muted);
+}
+
+/* Search Section */
+.search-section {
+    margin-bottom: 25px;
+}
+
+.search-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: var(--primary);
+}
+
+.search-box button {
+    padding: 15px 28px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #1d4ed8;
+}
+
+/* Current Weather Card */
+.current-weather {
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+    color: white;
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 35px;
+}
+
+.weather-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.weather-heading h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.weather-heading p {
+    color: #dbeafe;
+}
+
+.weather-icon {
+    font-size: 65px;
+}
+
+.temperature {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.temperature h3 {
+    font-size: 65px;
+}
+
+.temperature p {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+/* Weather Details */
+.weather-details {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.detail-box {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 18px 35px;
+    border-radius: 15px;
+    min-width: 160px;
+}
+
+.detail-box span {
+    font-size: 25px;
+}
+
+.detail-box p {
+    margin: 8px 0;
+    color: #dbeafe;
+}
+
+.detail-box h4 {
+    font-size: 18px;
+}
+
+/* Forecast Section */
+.forecast-section h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.forecast-container {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+}
+
+.forecast-card {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    background: var(--card-bg);
+    padding: 20px 10px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-6px);
+}
+
+.forecast-card h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.forecast-card span {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.forecast-card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.forecast-card small {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .forecast-container {
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 15px;
+    }
+
+    .forecast-card {
+        flex: 0 0 115px;
+    }
+
+    .weather-details {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .app-header h1 {
+        font-size: 26px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .weather-heading h2 {
+        font-size: 21px;
+    }
+
+    .weather-icon {
+        font-size: 45px;
+    }
+
+    .temperature h3 {
+        font-size: 50px;
+    }
+
+    .current-weather {
+        padding: 22px;
+    }
+
+    .detail-box {
+        flex: 1;
+        padding: 15px;
+        min-width: 120px;
+    }
+}
