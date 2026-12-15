@@ -267,3 +267,35 @@ footer {
         min-width: 120px;
     }
 }
+
+/* Celsius / Fahrenheit Toggle Button */
+#unit-toggle {
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+#unit-toggle:hover {
+    background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Click Effect */
+#unit-toggle:active {
+    transform: scale(0.96);
+}
+
+/* Keyboard Focus */
+#unit-toggle:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
